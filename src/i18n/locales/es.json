@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "technologies": "Tecnologías",
+    "contact": "Contacto"
+  },
+  "projects": {
+    "title": "Proyectos",
+    "viewCode": "Ver código",
+    "items": {
+      "project_1": {
+        "title": "Sistema de Gestión de Inventario",
+        "description": "Aplicación completa para control de stock en pequeños negocios. Dashboard con KPIs, CRUD de productos y categorías, movimientos de entrada/salida, alertas de bajo stock, generación de códigos QR con escáner, y reportes con gráficos y exportación CSV."
+      },
+      "project_2": {
+        "title": "Chilao Terraza - Sitio Web para Bar Restaurante",
+        "description": "Sitio web real en producción para un bar restaurante. Muestra productos con categorías, precios y descripciones. Incluye un panel administrativo separado para gestionar precios, productos y categorías. Proyecto pagado y en uso activo por el negocio."
+      },
+      "project_3": {
+        "title": "Casa Particular",
+        "description": "API REST para la gestión de alojamientos turísticos tipo casa particular en Cuba. Este backend está construido con Django y Django REST Framework, e incluye autenticación JWT, roles, permisos, filtros avanzados y documentación interactiva."
+      },
+      "project_4": {
+        "title": "Proyecto Kanban",
+        "description": "Permite gestionar tareas y también ir cambiando de estado según sea necesario."
+      },
+      "project_5": {
+        "title": "CryptoTracker",
+        "description": "Permite ver información sobre criptomonedas, su precio actual etc."
+      },
+      "project_6": {
+        "title": "Sitio de Películas",
+        "description": "Permite ver información sobre películas o series, también se puede buscar o marcar películas o series como favoritas."
+      },
+      "project_7": {
+        "title": "Piedra, papel y tijeras",
+        "description": "Videojuego en tiempo real de piedra, papel y tijeras utilizando web sockets."
+      },
+      "project_8": {
+        "title": "Generador de Perfil Readme en Github",
+        "description": "Un generador visual para crear un archivo README.md increíble para tu perfil de GitHub."
+      },
+      "project_9": {
+        "title": "DevMatch - Desafío de Memoria",
+        "description": "Un juego de memoria con temática de desarrollador. ¡Empareja pares de cartas de tecnologías, forma combos y compite en la tabla de clasificación global!"
+      },
+      "project_10": {
+        "title": "Remover Fondo",
+        "description": "Permite adjuntar una imagen y obtener una copia de la imagen pero quitándole el fondo."
+      }
+    }
+  },
+  "technologies": {
+    "title": "Tecnologías",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "others": "Otras"
+  },
+  "about": {
+    "title": "Quiénes somos",
+    "subtitle": "Un equipo cubano que ayuda a negocios como el tuyo a tener presencia en internet",
+    "photoAlt": "Equipo de la agencia",
+    "bio1": "Somos un equipo de tres personas que crea <strong>sitios web para negocios en Cuba</strong>: landing pages, menús digitales y catálogos con pedidos por WhatsApp. Hablamos claro, sin tecnicismos, y te acompañamos desde la primera conversación hasta que tu sitio queda publicado.",
+    "bio2": "Trabajamos de forma <strong>cercana y personal</strong>: te atendemos por WhatsApp, Instagram o Facebook, y coordinamos una visita para conocernos, mostrarte avances y cerrar el trabajo. Aceptamos <strong>pago en efectivo</strong> y te explicamos cada paso para que no te quede ninguna duda.",
+    "highlight1": "Trato directo, sin intermediarios",
+    "highlight2": "Entregamos rápido y cumplimos lo acordado",
+    "highlight3": "Sitios pensados para tu cliente, no para técnicos",
+    "highlight4": "Acompañamiento antes, durante y después",
+    "stats": {
+      "experience": "Años creando sitios",
+      "projects": "Negocios atendidos",
+      "technologies": "Tipos de sitio disponibles"
+    }
+  },
+  "contact": {
+    "title": "Contacto",
+    "description": "¿Tienes un proyecto en mente o simplemente quieres saludar? Escríbeme por cualquiera de estos medios.",
+    "phone": "Teléfono",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "cta": "¿Prefieres escribirme directamente?",
+    "sendEmail": "Enviar email"
+  },
+  "cv": {
+    "download": "Descargar CV",
+    "ariaLabel": "Descargar CV en español en formato PDF"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "role": "Desarrollador Full Stack",
+    "description": "Construyo experiencias web modernas, rápidas y accesibles.",
+    "viewProjects": "Ver proyectos"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados"
+  }
+}

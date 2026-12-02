@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "technologies": "Technologies",
+    "contact": "Contact"
+  },
+  "projects": {
+    "title": "Projects",
+    "viewCode": "View Code",
+    "items": {
+      "project_1": {
+        "title": "Inventory Management System",
+        "description": "Complete stock control application for small businesses. Dashboard with KPIs, product and category CRUD, inbound/outbound movements, low stock alerts, QR code generation with scanner, and reports with charts and CSV export."
+      },
+      "project_2": {
+        "title": "Chilao Terraza - Bar Restaurant Website",
+        "description": "Production website for a bar restaurant. Displays products with categories, prices, and descriptions. Includes a separate admin panel to manage prices, products, and categories. Paid project currently in active use by the business."
+      },
+      "project_3": {
+        "title": "Private Home",
+        "description": "REST API for managing tourist accommodations of the private home type in Cuba. This backend is built with Django and Django REST Framework, and includes JWT authentication, roles, permissions, advanced filters, and interactive documentation."
+      },
+      "project_4": {
+        "title": "Kanban Project",
+        "description": "Allows task management and changing status as needed."
+      },
+      "project_5": {
+        "title": "CryptoTracker",
+        "description": "Enables viewing cryptocurrency information, current prices, etc."
+      },
+      "project_6": {
+        "title": "Movies Site",
+        "description": "It allows you to view information about movies or series, you can also search or mark movies or series as favorites."
+      },
+      "project_7": {
+        "title": "Rock, Paper, Scissors",
+        "description": "Real-time Rock, Paper, Scissors video game using web sockets."
+      },
+      "project_8": {
+        "title": "GitHub Profile README Generator",
+        "description": "A visual generator to create an amazing README.md for your GitHub profile."
+      },
+      "project_9": {
+        "title": "DevMatch - Memory Challenge",
+        "description": "A developer-themed memory card game. Match pairs of tech stack cards, build combos, and compete on the global leaderboard!"
+      },
+      "project_10": {
+        "title": "Background Remover",
+        "description": "Allows uploading an image and obtaining a copy with the background removed."
+      }
+    }
+  },
+  "technologies": {
+    "title": "Technologies",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "others": "Others"
+  },
+  "about": {
+    "title": "Who we are",
+    "subtitle": "A Cuban team helping businesses like yours get online",
+    "photoAlt": "Agency team photo",
+    "bio1": "We're a three-person team building <strong>websites for businesses in Cuba</strong>: landing pages, digital menus, and catalogs with WhatsApp ordering. We speak plainly, no jargon, and walk with you from the first conversation until your site is live.",
+    "bio2": "We work <strong>up close and personally</strong>: we chat on WhatsApp, Instagram, or Facebook, and we schedule a visit to meet you, show you progress, and close the deal. We accept <strong>cash payment</strong> and explain every step so nothing feels confusing.",
+    "highlight1": "Direct contact, no middlemen",
+    "highlight2": "Fast delivery and we honor what we promise",
+    "highlight3": "Sites built for your customers, not for techies",
+    "highlight4": "Support before, during, and after",
+    "stats": {
+      "experience": "Years building sites",
+      "projects": "Businesses served",
+      "technologies": "Site types available"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Have a project in mind or just want to say hi? Reach out through any of these channels.",
+    "phone": "Phone",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "cta": "Prefer to email me directly?",
+    "sendEmail": "Send email"
+  },
+  "cv": {
+    "download": "Download CV",
+    "ariaLabel": "Download CV in English as PDF"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Full Stack Developer",
+    "description": "I build modern, fast, and accessible web experiences.",
+    "viewProjects": "View projects"
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  }
+}
