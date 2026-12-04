@@ -1,0 +1,72 @@
+---
+import { useTranslations } from '../i18n/utils';
+import type { Locale } from '../i18n/utils';
+import { contactIcons } from '../data/icons';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+
+type Channel = {
+  key: 'whatsapp' | 'instagram' | 'facebook' | 'phone';
+  icon: string;
+  href: string;
+  label: string;
+  external: boolean;
+};
+
+const channels: Channel[] = [
+  {
+    key: 'whatsapp',
+    icon: contactIcons.whatsapp,
+    href: t.contact.whatsapp.href,
+    label: t.contact.whatsapp.label,
+    external: true,
+  },
+  {
+    key: 'instagram',
+    icon: contactIcons.instagram,
+    href: t.contact.instagram.href,
+    label: t.contact.instagram.label,
+    external: true,
+  },
+  {
+    key: 'facebook',
+    icon: contactIcons.facebook,
+    href: t.contact.facebook.href,
+    label: t.contact.facebook.label,
+    external: true,
+  },
+  {
+    key: 'phone',
+    icon: contactIcons.phone,
+    href: t.contact.phone.href,
+    label: t.contact.phone.label,
+    external: false,
+  },
+];
+---
+
+<nav
+  aria-label={locale === 'es' ? 'Redes sociales' : 'Social media'}
+  class="fixed z-40 right-3 sm:right-4 top-1/2 -translate-y-1/2
+         flex flex-col gap-2 sm:gap-3
+         pr-[env(safe-area-inset-right)]"
+>
+  {
+    channels.map((c) => (
+      <a
+        href={c.href}
+        target={c.external ? '_blank' : undefined}
+        rel={c.external ? 'noopener noreferrer' : undefined}
+        aria-label={c.label}
+        title={c.label}
+        class="mx-auto mb-3 flex items-center justify-center w-12 h-12 rounded-full
+                     bg-primary-50 text-primary dark:bg-primary-900/30 dark:text-primary-300
+                     group-hover:bg-primary group-hover:text-white transition-colors
+                     [&>svg]:w-6 [&>svg]:h-6"
+        set:html={c.icon}
+      />
+    ))
+  }
+</nav>
