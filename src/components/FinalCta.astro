@@ -1,0 +1,32 @@
+---
+import { useTranslations } from '../i18n/utils';
+import type { Locale } from '../i18n/utils';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+---
+
+<section id="contact" class="py-16 sm:py-24 bg-primary text-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl sm:text-4xl font-bold">{t.finalCta.title}</h2>
+    <p class="mt-4 text-lg text-white/90 max-w-2xl mx-auto">{t.finalCta.subtitle}</p>
+
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+      <a
+        href={t.finalCta.whatsappHref}
+        class="inline-flex items-center justify-center gap-2 rounded-lg bg-white text-primary-dark hover:bg-white/90 font-semibold px-6 py-3 transition-colors"
+      >
+        {t.finalCta.whatsappLabel}
+      </a>
+      <a
+        href={t.finalCta.phoneHref}
+        class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/40 hover:bg-white/10 text-white font-semibold px-6 py-3 transition-colors"
+      >
+        {t.finalCta.phoneLabel}
+      </a>
+    </div>
+
+    <p class="mt-6 text-sm text-white/80">{t.finalCta.socialLine}</p>
+  </div>
+</section>

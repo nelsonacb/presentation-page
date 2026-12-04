@@ -1,0 +1,48 @@
+---
+import { useTranslations } from '../i18n/utils';
+import type { Locale } from '../i18n/utils';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+---
+
+<section
+  id="hero"
+  class="relative overflow-hidden bg-linear-to-b from-background to-primary-50/40 dark:to-primary-900/10 pt-24 pb-16 sm:pt-32 sm:pb-24"
+>
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <span
+      class="inline-flex items-center gap-2 rounded-full bg-primary-50 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 text-xs sm:text-sm font-medium px-3 py-1 mb-6"
+    >
+      <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+      {t.hero.badge}
+    </span>
+
+    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-foreground">
+      {t.hero.title}
+      <span class="text-primary">{t.hero.titleAccent}</span>
+    </h1>
+
+    <p class="mt-6 max-w-2xl mx-auto text-lg text-foreground/70">
+      {t.hero.subtitle}
+    </p>
+
+    <div class="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
+      <a
+        href={t.hero.ctaPrimaryHref}
+        class="inline-flex items-center justify-center rounded-lg bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 text-base transition-colors"
+      >
+        {t.hero.ctaPrimary}
+      </a>
+      <a
+        href="#projects"
+        class="inline-flex items-center justify-center rounded-lg border border-border bg-background hover:bg-muted text-foreground font-semibold px-6 py-3 text-base transition-colors"
+      >
+        {t.hero.ctaSecondary}
+      </a>
+    </div>
+
+    <p class="mt-6 text-sm text-foreground/50">{t.hero.trustLine}</p>
+  </div>
+</section>

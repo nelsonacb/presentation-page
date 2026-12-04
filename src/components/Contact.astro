@@ -1,0 +1,107 @@
+---
+import { useTranslations } from '../i18n/utils';
+import type { Locale } from '../i18n/utils';
+
+
+import whatsappSvg from '../assets/contacts/whatsapp.svg?raw';
+import instagramSvg from '../assets/contacts/instagram.svg?raw';
+import facebookSvg from '../assets/contacts/facebook.svg?raw';
+import phoneSvg from '../assets/contacts/phone.svg?raw';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const { t } = useTranslations(locale);
+
+type Channel = {
+  key: 'whatsapp' | 'instagram' | 'facebook' | 'phone';
+  icon: string;
+  href: string;
+  label: string;
+  value: string;
+  external: boolean;
+};
+
+
+function normalize(svg: string) {
+  return svg
+    .replace(/<\?xml[^>]*\?>/g, '')           
+    .replace(/<svg([^>]*)>/i, (_, attrs) => {
+     
+      let a = attrs
+        .replace(/\s(width|height)="[^"]*"/g, '')
+        .replace(/\sfill="[^"]*"/g, '');
+      return `<svg${a} width="24" height="24" fill="currentColor" aria-hidden="true">`;
+    });
+}
+
+const channels: Channel[] = [
+  {
+    key: 'whatsapp',
+    icon: normalize(whatsappSvg),
+    href: t.contact.whatsapp.href,
+    label: t.contact.whatsapp.label,
+    value: t.contact.whatsapp.value,
+    external: true,
+  },
+  {
+    key: 'instagram',
+    icon: normalize(instagramSvg),
+    href: t.contact.instagram.href,
+    label: t.contact.instagram.label,
+    value: t.contact.instagram.value,
+    external: true,
+  },
+  {
+    key: 'facebook',
+    icon: normalize(facebookSvg),
+    href: t.contact.facebook.href,
+    label: t.contact.facebook.label,
+    value: t.contact.facebook.value,
+    external: true,
+  },
+  {
+    key: 'phone',
+    icon: normalize(phoneSvg),
+    href: t.contact.phone.href,
+    label: t.contact.phone.label,
+    value: t.contact.phone.value,
+    external: false,
+  },
+];
+---
+
+<section id="contact-details" class="py-16 sm:py-24 bg-background">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-foreground">{t.contact.title}</h2>
+      <p class="mt-4 text-lg text-foreground/70">{t.contact.subtitle}</p>
+    </div>
+
+    <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        channels.map((c) => (
+          <a
+            href={c.href}
+            target={c.external ? '_blank' : undefined}
+            rel={c.external ? 'noopener noreferrer' : undefined}
+            class="rounded-xl border border-border bg-background p-6 text-center
+          hover:border-primary
+          transition-colors"
+          >
+            <span
+              class="mx-auto mb-3 flex items-center justify-center w-12 h-12 rounded-full
+                     bg-primary-50 text-primary dark:bg-primary-900/30 dark:text-primary-300
+                     group-hover:bg-primary group-hover:text-white transition-colors
+                     [&>svg]:w-6 [&>svg]:h-6"
+              set:html={c.icon}
+            />
+            <div class="font-semibold text-foreground">{c.label}</div>
+            <div class="mt-1 text-sm text-foreground/60">{c.value}</div>
+          </a>
+        ))
+      }
+    </div>
+
+    <p class="mt-8 text-center text-sm text-foreground/60">{t.contact.note}</p>
+  </div>
+</section>

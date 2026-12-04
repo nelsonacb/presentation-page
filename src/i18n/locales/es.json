@@ -1,10 +1,11 @@
 {
   "nav": {
     "home": "Inicio",
-    "about": "Sobre mí",
+    "how-it-works": "Cómo funciona",
     "projects": "Proyectos",
-    "technologies": "Tecnologías",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "faq": "Preguntas frecuentes",
+    "contact-details": "Detalles de contacto"
   },
   "projects": {
     "title": "Proyectos",
@@ -75,26 +76,100 @@
     }
   },
   "contact": {
-    "title": "Contacto",
-    "description": "¿Tienes un proyecto en mente o simplemente quieres saludar? Escríbeme por cualquiera de estos medios.",
-    "phone": "Teléfono",
-    "email": "Email",
-    "linkedin": "LinkedIn",
-    "github": "GitHub",
-    "cta": "¿Prefieres escribirme directamente?",
-    "sendEmail": "Enviar email"
+    "title": "Conversemos",
+    "subtitle": "Elige el canal que prefieras. Respondemos rápido y sin compromiso.",
+    "whatsapp": {
+      "label": "WhatsApp Business",
+      "value": "+53 5XXX XXXX",
+      "href": "https://wa.me/53XXXXXXXXX"
+    },
+    "instagram": {
+      "label": "Instagram",
+      "value": "@tu_negocio",
+      "href": "https://instagram.com/tu_negocio"
+    },
+    "facebook": {
+      "label": "Facebook",
+      "value": "Tu Negocio",
+      "href": "https://facebook.com/tu_negocio"
+    },
+    "phone": {
+      "label": "Llamada",
+      "value": "+53 5XXX XXXX",
+      "href": "tel:+5355XXXXXXX"
+    },
+    "note": "Atendemos de lunes a sábado. También coordinamos visitas para conocer tu negocio en persona."
   },
   "cv": {
     "download": "Descargar CV",
     "ariaLabel": "Descargar CV en español en formato PDF"
   },
   "hero": {
-    "greeting": "Hola, soy",
-    "role": "Desarrollador Full Stack",
-    "description": "Construyo experiencias web modernas, rápidas y accesibles.",
-    "viewProjects": "Ver proyectos"
+    "badge": "Sitios web para negocios cubanos",
+    "title": "Tu negocio en internet,",
+    "titleAccent": "sin complicaciones",
+    "subtitle": "Creamos landing pages, menús digitales y catálogos con pedidos por WhatsApp. Hablamos claro, te acompañamos y entregamos rápido.",
+    "ctaPrimary": "Quiero mi sitio web",
+    "ctaPrimaryHref": "https://wa.me/53XXXXXXXXX",
+    "ctaSecondary": "Ver ejemplos",
+    "trustLine": "Trato directo · Entrega rápida · Pago en efectivo"
+  },
+  "howItWorks": {
+    "title": "¿Cómo funciona?",
+    "subtitle": "En 4 pasos simples, tu negocio ya está en internet. Tú no necesitas saber nada de tecnología.",
+    "step1Title": "Nos cuentas de tu negocio",
+    "step1Desc": "Nos escribes por WhatsApp o nos vemos en persona. Nos dices qué haces, qué quieres mostrar y cómo te contactan tus clientes.",
+    "step2Title": "Elegimos y diseñamos",
+    "step2Desc": "Te mostramos los 3 tipos de sitio que tenemos (landing, menú digital o catálogo) y armamos una propuesta con tu logo, fotos y colores.",
+    "step3Title": "Revisas y ajustamos",
+    "step3Desc": "Te enviamos el sitio para que lo veas. Cambiamos lo que quieras hasta que quede como te gusta. Sin sorpresas.",
+    "step4Title": "Publicamos y listo",
+    "step4Desc": "Ponemos tu sitio en línea, te enseñamos a compartirlo y quedamos pendientes por si necesitas algo después.",
+    "cta": "Empezar mi sitio",
+    "ctaHref": "https://wa.me/53XXXXXXXXX"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "subtitle": "Lo que más nos preguntan los dueños de negocio antes de empezar.",
+    "q1": {
+      "q": "¿Necesito saber de computadoras?",
+      "a": "No. Nosotros nos encargamos de todo lo técnico. Tú solo nos cuentas de tu negocio y revisas cómo va quedando."
+    },
+    "q2": {
+      "q": "¿Cuánto tarda mi sitio?",
+      "a": "Una landing o un menú digital suele estar en pocos días. Un catálogo o algo más grande toma un poco más. Siempre te damos una fecha concreta antes de empezar."
+    },
+    "q3": {
+      "q": "¿Cómo se paga?",
+      "a": "Coordinamos una visita, te mostramos el avance y cobramos en efectivo. Te explicamos todo con claridad antes de que pagues."
+    },
+    "q4": {
+      "q": "¿Y si después quiero cambiar algo?",
+      "a": "Nos escribes por WhatsApp y lo vemos. Los cambios pequeños los resolvemos rápido. Para cambios grandes te decimos cuánto cuesta antes de hacerlo."
+    },
+    "q5": {
+      "q": "¿Mi sitio va a aparecer en Google?",
+      "a": "Sí, preparamos el sitio para que Google pueda encontrarlo. La posición depende de muchos factores, pero te damos las bases y te explicamos cómo mejorarla."
+    },
+    "q6": {
+      "q": "¿Puedo atender pedidos por WhatsApp?",
+      "a": "Sí. Los catálogos y menús digitales incluyen botones para que tus clientes te escriban directo por WhatsApp con su pedido."
+    },
+    "more": "¿Tienes otra pregunta?",
+    "contactLabel": "Escríbenos por WhatsApp",
+    "contactHref": "https://wa.me/53XXXXXXXXX"
+  },
+  "finalCta": {
+    "title": "¿Listo para que tu negocio tenga su sitio web?",
+    "subtitle": "Escríbenos sin compromiso. Te decimos qué tipo de sitio te conviene y cuánto cuesta, en palabras claras.",
+    "whatsappLabel": "Escribir por WhatsApp",
+    "whatsappHref": "https://wa.me/53XXXXXXXXX",
+    "phoneLabel": "Llamar ahora",
+    "phoneHref": "tel:+5355XXXXXXX",
+    "socialLine": "También nos encuentras en Instagram y Facebook"
   },
   "footer": {
+    "brand": "Nombre del Negocio",
     "rights": "Todos los derechos reservados"
   }
 }

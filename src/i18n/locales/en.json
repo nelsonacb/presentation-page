@@ -1,10 +1,11 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About",
+    "how-it-works": "How it work",
     "projects": "Projects",
-    "technologies": "Technologies",
-    "contact": "Contact"
+    "contact": "Contact",
+    "faq": "FAQ",
+    "contact-details": "Contact details"
   },
   "projects": {
     "title": "Projects",
@@ -75,26 +76,100 @@
     }
   },
   "contact": {
-    "title": "Contact",
-    "description": "Have a project in mind or just want to say hi? Reach out through any of these channels.",
-    "phone": "Phone",
-    "email": "Email",
-    "linkedin": "LinkedIn",
-    "github": "GitHub",
-    "cta": "Prefer to email me directly?",
-    "sendEmail": "Send email"
+    "title": "Let's talk",
+    "subtitle": "Pick the channel you prefer. We reply fast and with no commitment.",
+    "whatsapp": {
+      "label": "WhatsApp Business",
+      "value": "+53 5XXX XXXX",
+      "href": "https://wa.me/53XXXXXXXXX"
+    },
+    "instagram": {
+      "label": "Instagram",
+      "value": "@your_business",
+      "href": "https://instagram.com/your_business"
+    },
+    "facebook": {
+      "label": "Facebook",
+      "value": "Your Business",
+      "href": "https://facebook.com/your_business"
+    },
+    "phone": {
+      "label": "Phone call",
+      "value": "+53 5XXX XXXX",
+      "href": "tel:+5355XXXXXXX"
+    },
+    "note": "We're available Monday to Saturday. We also schedule visits to meet your business in person."
   },
   "cv": {
     "download": "Download CV",
     "ariaLabel": "Download CV in English as PDF"
   },
   "hero": {
-    "greeting": "Hi, I'm",
-    "role": "Full Stack Developer",
-    "description": "I build modern, fast, and accessible web experiences.",
-    "viewProjects": "View projects"
+    "badge": "Websites for Cuban businesses",
+    "title": "Your business online,",
+    "titleAccent": "without the hassle",
+    "subtitle": "We build landing pages, digital menus, and catalogs with WhatsApp ordering. We speak plainly, walk you through every step, and deliver fast.",
+    "ctaPrimary": "I want my website",
+    "ctaPrimaryHref": "https://wa.me/53XXXXXXXXX",
+    "ctaSecondary": "See examples",
+    "trustLine": "Direct contact · Fast delivery · Cash payment"
+  },
+  "howItWorks": {
+    "title": "How does it work?",
+    "subtitle": "In 4 simple steps, your business is online. You don't need to know anything about technology.",
+    "step1Title": "Tell us about your business",
+    "step1Desc": "Message us on WhatsApp or meet us in person. Tell us what you do, what you want to show, and how your customers reach you.",
+    "step2Title": "We choose and design",
+    "step2Desc": "We show you the 3 types of site we offer (landing page, digital menu, or catalog) and put together a proposal with your logo, photos, and colors.",
+    "step3Title": "You review and we adjust",
+    "step3Desc": "We send you the site so you can see it. We change whatever you want until it looks the way you like. No surprises.",
+    "step4Title": "We publish and you're set",
+    "step4Desc": "We put your site online, show you how to share it, and stay in touch in case you need anything later.",
+    "cta": "Start my website",
+    "ctaHref": "https://wa.me/53XXXXXXXXX"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "What business owners ask us most before getting started.",
+    "q1": {
+      "q": "Do I need to know about computers?",
+      "a": "No. We handle all the technical stuff. You just tell us about your business and review how it's coming along."
+    },
+    "q2": {
+      "q": "How long does my site take?",
+      "a": "A landing page or digital menu is usually ready in a few days. A catalog or something bigger takes a bit longer. We always give you a specific date before we start."
+    },
+    "q3": {
+      "q": "How do I pay?",
+      "a": "We schedule a visit, show you the progress, and collect payment in cash. We explain everything clearly before you pay."
+    },
+    "q4": {
+      "q": "What if I want to change something later?",
+      "a": "Message us on WhatsApp and we'll take care of it. Small changes are quick to fix. For bigger changes, we tell you the cost before we do anything."
+    },
+    "q5": {
+      "q": "Will my site show up on Google?",
+      "a": "Yes, we set up the site so Google can find it. Ranking depends on many factors, but we give you the foundations and explain how to improve it."
+    },
+    "q6": {
+      "q": "Can I take orders through WhatsApp?",
+      "a": "Yes. Catalogs and digital menus include buttons so your customers can message you directly on WhatsApp with their order."
+    },
+    "more": "Have another question?",
+    "contactLabel": "Message us on WhatsApp",
+    "contactHref": "https://wa.me/53XXXXXXXXX"
+  },
+  "finalCta": {
+    "title": "Ready for your business to have its own website?",
+    "subtitle": "Write to us with no commitment. We'll tell you which type of site fits you best and how much it costs, in plain words.",
+    "whatsappLabel": "Message us on WhatsApp",
+    "whatsappHref": "https://wa.me/53XXXXXXXXX",
+    "phoneLabel": "Call now",
+    "phoneHref": "tel:+5355XXXXXXX",
+    "socialLine": "You can also find us on Instagram and Facebook"
   },
   "footer": {
+    "brand": "Business Name",
     "rights": "All rights reserved"
   }
 }

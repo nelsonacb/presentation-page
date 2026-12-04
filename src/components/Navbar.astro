@@ -1,7 +1,7 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import ThemeToggle from './ThemeToggle.astro'; 
-import logo from '../assets/img/logo.svg';
+import logo from '../assets/img/logo-transparent.svg';
 import { useTranslations } from '../i18n/utils';
 import type { Locale } from '../i18n/utils';
 
@@ -18,10 +18,11 @@ const currentPath =
 
 const navItems = [
   { key: 'home', href: '#hero' },
-  { key: 'about', href: '#about' },
+  { key: 'how-it-works', href: '#how-it-works' },
   { key: 'projects', href: '#projects' },
-  { key: 'technologies', href: '#technologies' },
   { key: 'contact', href: '#contact' },
+  { key: 'faq', href: '#faq' },
+  { key: 'contact-details', href: '#contact-details' },
 ] as const;
 ---
 

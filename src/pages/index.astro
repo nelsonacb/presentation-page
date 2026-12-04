@@ -1,22 +1,27 @@
 ---
 import BaseLayout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
-import ProjectCard from '../components/sections/Projects.astro';
+import ProjectCard from '../components/Projects.astro';
 import Footer from '../components/Footer.astro';
-import Hero from '../components/sections/Hero.astro';
-import About from '../components/sections/About.astro';
-import Contact from '../components/sections/Contact.astro';
+import Hero from '../components/Hero.astro';
+import Contact from '../components/Contact.astro';
+import HowItWorks from '../components/HowItWorks.astro';
+import FinalCta from '../components/FinalCta.astro';
+import Faq from '../components/Faq.astro';
+
 
 const locale = 'es';
 
 ---
 
-<BaseLayout title="Mi Portafolio | Desarrollador Full Stack" locale="es">
+<BaseLayout title="Página de Presentación" locale="es">
   <Navbar locale={locale} />
   <main class="pt-16">
     <Hero locale={locale} />
-    <About locale={locale} />
+    <HowItWorks locale={locale}/>
 	  <ProjectCard locale={locale} />
+    <FinalCta locale={locale}/>
+    <Faq locale={locale}/>
     <Contact locale={locale} />
   </main>
   <Footer locale={locale} />
