@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Home",
-    "how-it-works": "How it work",
+    "how-it-works": "How it works",
     "projects": "Projects",
     "contact": "Contact",
     "faq": "FAQ",
@@ -9,47 +9,47 @@
   },
   "projects": {
     "title": "Projects",
-    "viewCode": "View Code",
+    "viewCode": "View code",
     "items": {
       "project_1": {
         "title": "Inventory Management System",
-        "description": "Complete stock control application for small businesses. Dashboard with KPIs, product and category CRUD, inbound/outbound movements, low stock alerts, QR code generation with scanner, and reports with charts and CSV export."
+        "description": "Complete application for stock control in small businesses. Dashboard with KPIs, product and category CRUD, entry/exit movements, low stock alerts, QR code generation with scanner, and reports with charts and CSV export."
       },
       "project_2": {
-        "title": "Chilao Terraza - Bar Restaurant Website",
-        "description": "Production website for a bar restaurant. Displays products with categories, prices, and descriptions. Includes a separate admin panel to manage prices, products, and categories. Paid project currently in active use by the business."
+        "title": "Chilao Terraza - Website for a Bar & Restaurant",
+        "description": "Real production website for a bar & restaurant. Displays products with categories, prices, and descriptions. Includes a separate admin panel to manage prices, products, and categories. Paid project actively used by the business."
       },
       "project_3": {
-        "title": "Private Home",
-        "description": "REST API for managing tourist accommodations of the private home type in Cuba. This backend is built with Django and Django REST Framework, and includes JWT authentication, roles, permissions, advanced filters, and interactive documentation."
+        "title": "Casa Particular",
+        "description": "REST API for managing tourist accommodations (casa particular type) in Cuba. This backend is built with Django and Django REST Framework, and includes JWT authentication, roles, permissions, advanced filters, and interactive documentation."
       },
       "project_4": {
         "title": "Kanban Project",
-        "description": "Allows task management and changing status as needed."
+        "description": "Lets you manage tasks and also change their status as needed."
       },
       "project_5": {
         "title": "CryptoTracker",
-        "description": "Enables viewing cryptocurrency information, current prices, etc."
+        "description": "Lets you view information about cryptocurrencies, their current price, etc."
       },
       "project_6": {
-        "title": "Movies Site",
-        "description": "It allows you to view information about movies or series, you can also search or mark movies or series as favorites."
+        "title": "Movie Site",
+        "description": "Lets you view information about movies or series; you can also search for or mark movies or series as favorites."
       },
       "project_7": {
         "title": "Rock, Paper, Scissors",
-        "description": "Real-time Rock, Paper, Scissors video game using web sockets."
+        "description": "Real-time rock, paper, scissors video game using web sockets."
       },
       "project_8": {
-        "title": "GitHub Profile README Generator",
-        "description": "A visual generator to create an amazing README.md for your GitHub profile."
+        "title": "GitHub Readme Profile Generator",
+        "description": "A visual generator to create an awesome README.md file for your GitHub profile."
       },
       "project_9": {
         "title": "DevMatch - Memory Challenge",
-        "description": "A developer-themed memory card game. Match pairs of tech stack cards, build combos, and compete on the global leaderboard!"
+        "description": "A developer-themed memory game. Match pairs of technology cards, form combos, and compete on the global leaderboard!"
       },
       "project_10": {
-        "title": "Background Remover",
-        "description": "Allows uploading an image and obtaining a copy with the background removed."
+        "title": "Remove Background",
+        "description": "Lets you upload an image and get a copy of the image with the background removed."
       }
     }
   },
@@ -60,116 +60,112 @@
     "others": "Others"
   },
   "about": {
-    "title": "Who we are",
-    "subtitle": "A Cuban team helping businesses like yours get online",
-    "photoAlt": "Agency team photo",
-    "bio1": "We're a three-person team building <strong>websites for businesses in Cuba</strong>: landing pages, digital menus, and catalogs with WhatsApp ordering. We speak plainly, no jargon, and walk with you from the first conversation until your site is live.",
-    "bio2": "We work <strong>up close and personally</strong>: we chat on WhatsApp, Instagram, or Facebook, and we schedule a visit to meet you, show you progress, and close the deal. We accept <strong>cash payment</strong> and explain every step so nothing feels confusing.",
-    "highlight1": "Direct contact, no middlemen",
-    "highlight2": "Fast delivery and we honor what we promise",
-    "highlight3": "Sites built for your customers, not for techies",
+    "title": "About us",
+    "subtitle": "A Cuban team helping businesses like yours have a presence on the internet",
+    "photoAlt": "Agency team",
+    "bio1": "We are a team of three people who create <strong>websites for businesses in Cuba</strong>: landing pages, digital menus, and catalogs with WhatsApp ordering. We speak plainly, without technical jargon, and we accompany you from the first conversation until your site is published.",
+    "bio2": "We work in a <strong>close and personal</strong> way: we assist you via WhatsApp, Instagram, or Facebook, and we arrange a visit to meet you, show you progress, and finalize the work. We accept <strong>cash payment</strong> and explain every step so you have no doubts.",
+    "highlight1": "Direct dealing, no middlemen",
+    "highlight2": "We deliver fast and honor what we agree",
+    "highlight3": "Sites designed for your customer, not for technicians",
     "highlight4": "Support before, during, and after",
     "stats": {
-      "experience": "Years building sites",
+      "experience": "Years creating sites",
       "projects": "Businesses served",
-      "technologies": "Site types available"
+      "technologies": "Types of sites available"
     }
   },
   "contact": {
     "title": "Let's talk",
-    "subtitle": "Pick the channel you prefer. We reply fast and with no commitment.",
+    "subtitle": "Choose the channel you prefer. We respond quickly and with no obligation.",
     "whatsapp": {
       "label": "WhatsApp Business",
-      "value": "+53 5XXX XXXX",
-      "href": "https://wa.me/53XXXXXXXXX"
+      "value": "+53 5359120806",
+      "href": "https://wa.me/5359120806"
     },
     "instagram": {
       "label": "Instagram",
-      "value": "@your_business",
-      "href": "https://instagram.com/your_business"
+      "value": "@tu_negocio",
+      "href": "https://instagram.com/tu_negocio"
     },
     "facebook": {
       "label": "Facebook",
-      "value": "Your Business",
-      "href": "https://facebook.com/your_business"
+      "value": "Tu Negocio",
+      "href": "https://facebook.com/tu_negocio"
     },
     "phone": {
-      "label": "Phone call",
+      "label": "Call",
       "value": "+53 5XXX XXXX",
       "href": "tel:+5355XXXXXXX"
     },
-    "note": "We're available Monday to Saturday. We also schedule visits to meet your business in person."
+    "note": "We attend Monday to Saturday (8:00 AM - 5:00 PM)."
   },
   "cv": {
     "download": "Download CV",
-    "ariaLabel": "Download CV in English as PDF"
+    "ariaLabel": "Download CV in Spanish in PDF format"
   },
   "hero": {
     "badge": "Websites for Cuban businesses",
-    "title": "Your business online,",
-    "titleAccent": "without the hassle",
-    "subtitle": "We build landing pages, digital menus, and catalogs with WhatsApp ordering. We speak plainly, walk you through every step, and deliver fast.",
+    "title": "Your business on the internet,",
+    "titleAccent": " with its own professional presence",
+    "subtitle": "We create websites tailored to your business. We adapt to what you need to stand out. We speak plainly, we support you, and we deliver fast.",
     "ctaPrimary": "I want my website",
-    "ctaPrimaryHref": "https://wa.me/53XXXXXXXXX",
+    "ctaPrimaryHref": "https://wa.me/5359120806",
     "ctaSecondary": "See examples",
-    "trustLine": "Direct contact · Fast delivery · Cash payment"
+    "trustLine": "Direct dealing · Fast delivery · Cash payment"
   },
   "howItWorks": {
     "title": "How does it work?",
-    "subtitle": "In 4 simple steps, your business is online. You don't need to know anything about technology.",
+    "subtitle": "In 4 simple steps, your business is already on the internet. You don't need to know anything about technology.",
     "step1Title": "Tell us about your business",
-    "step1Desc": "Message us on WhatsApp or meet us in person. Tell us what you do, what you want to show, and how your customers reach you.",
-    "step2Title": "We choose and design",
-    "step2Desc": "We show you the 3 types of site we offer (landing page, digital menu, or catalog) and put together a proposal with your logo, photos, and colors.",
-    "step3Title": "You review and we adjust",
-    "step3Desc": "We send you the site so you can see it. We change whatever you want until it looks the way you like. No surprises.",
-    "step4Title": "We publish and you're set",
-    "step4Desc": "We put your site online, show you how to share it, and stay in touch in case you need anything later.",
-    "cta": "Start my website",
-    "ctaHref": "https://wa.me/53XXXXXXXXX"
+    "step1Desc": "You write to us via WhatsApp or social media and tell us what you need. If you don't know exactly what to ask for, don't worry—we advise you to find the best solution.",
+    "step2Title": "We send you a clear proposal",
+    "step2Desc": "We analyze your case and present a personalized proposal. If you want to change something, we adjust it.",
+    "step3Title": "We publish your site",
+    "step3Desc": "Once the proposal is approved, your website is published and ready to attract customers.",
+    "step4Title": "Follow-up",
+    "step4Desc": "We don't disappear. If you wish, we support you so everything works perfectly with our monthly maintenance service.",
+    "cta": "Start my site",
+    "ctaHref": "https://wa.me/5359120806"
   },
   "faq": {
     "title": "Frequently asked questions",
-    "subtitle": "What business owners ask us most before getting started.",
+    "subtitle": "What business owners ask us most before starting.",
     "q1": {
       "q": "Do I need to know about computers?",
-      "a": "No. We handle all the technical stuff. You just tell us about your business and review how it's coming along."
+      "a": "No. We take care of everything technical. You just tell us about your business and review how it's coming along."
     },
     "q2": {
       "q": "How long does my site take?",
-      "a": "A landing page or digital menu is usually ready in a few days. A catalog or something bigger takes a bit longer. We always give you a specific date before we start."
-    },
-    "q3": {
-      "q": "How do I pay?",
-      "a": "We schedule a visit, show you the progress, and collect payment in cash. We explain everything clearly before you pay."
+      "a": "A landing page or digital menu is usually ready in a few days. A catalog or something larger takes a bit longer. We always give you a specific date before starting."
     },
     "q4": {
       "q": "What if I want to change something later?",
-      "a": "Message us on WhatsApp and we'll take care of it. Small changes are quick to fix. For bigger changes, we tell you the cost before we do anything."
+      "a": "You write to us via WhatsApp and we'll see. Small changes we resolve quickly. Larger changes are included in our monthly maintenance service."
     },
     "q5": {
-      "q": "Will my site show up on Google?",
-      "a": "Yes, we set up the site so Google can find it. Ranking depends on many factors, but we give you the foundations and explain how to improve it."
+      "q": "Will my site appear on Google?",
+      "a": "Yes, our service includes SEO, which is precisely so your business is easily found when searched for."
     },
     "q6": {
-      "q": "Can I take orders through WhatsApp?",
-      "a": "Yes. Catalogs and digital menus include buttons so your customers can message you directly on WhatsApp with their order."
+      "q": "Can I take orders via WhatsApp?",
+      "a": "Yes. Catalogs and digital menus include buttons so your customers can write to you directly on WhatsApp with their order."
     },
-    "more": "Have another question?",
-    "contactLabel": "Message us on WhatsApp",
-    "contactHref": "https://wa.me/53XXXXXXXXX"
+    "more": "Do you have another question?",
+    "contactLabel": "Write to us on WhatsApp",
+    "contactHref": "https://wa.me/5359120806"
   },
   "finalCta": {
-    "title": "Ready for your business to have its own website?",
-    "subtitle": "Write to us with no commitment. We'll tell you which type of site fits you best and how much it costs, in plain words.",
-    "whatsappLabel": "Message us on WhatsApp",
-    "whatsappHref": "https://wa.me/53XXXXXXXXX",
+    "title": "Ready for your business to have its website?",
+    "subtitle": "Write to us with no obligation. We tell you what type of site suits you and how much it costs, in plain words.",
+    "whatsappLabel": "Write on WhatsApp",
+    "whatsappHref": "https://wa.me/5359120806",
     "phoneLabel": "Call now",
     "phoneHref": "tel:+5355XXXXXXX",
     "socialLine": "You can also find us on Instagram and Facebook"
   },
   "footer": {
-    "brand": "Business Name",
+    "brand": "Auge Digital | Web development agency",
     "rights": "All rights reserved"
   }
 }
