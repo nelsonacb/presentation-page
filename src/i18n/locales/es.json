@@ -8,56 +8,30 @@
     "contact-details": "Detalles de contacto"
   },
   "projects": {
-    "title": "Proyectos",
-    "viewCode": "Ver código",
+    "title": "Sitios web",
+    "viewCode": "Ver sitio web",
     "items": {
       "project_1": {
-        "title": "Sistema de Gestión de Inventario",
-        "description": "Aplicación completa para control de stock en pequeños negocios. Dashboard con KPIs, CRUD de productos y categorías, movimientos de entrada/salida, alertas de bajo stock, generación de códigos QR con escáner, y reportes con gráficos y exportación CSV."
+        "title": "Catálogo de productos",
+        "description": "Catálogo digital de productos con pedidos directos por WhatsApp. Tus clientes exploran, eligen y piden en segundos, sin fricción."
       },
       "project_2": {
         "title": "Chilao Terraza - Sitio Web para Bar Restaurante",
         "description": "Sitio web real en producción para un bar restaurante. Muestra productos con categorías, precios y descripciones. Incluye un panel administrativo separado para gestionar precios, productos y categorías. Proyecto pagado y en uso activo por el negocio."
       },
       "project_3": {
-        "title": "Casa Particular",
-        "description": "API REST para la gestión de alojamientos turísticos tipo casa particular en Cuba. Este backend está construido con Django y Django REST Framework, e incluye autenticación JWT, roles, permisos, filtros avanzados y documentación interactiva."
+        "title": "Landing page para tu negocio",
+        "description": "Landing page profesional, rápida y enfocada en resultados: presenta tu negocio y convierte visitas en clientes."
       },
       "project_4": {
-        "title": "Proyecto Kanban",
-        "description": "Permite gestionar tareas y también ir cambiando de estado según sea necesario."
+        "title": "Landing page animada para tu negocio",
+        "description": "Landing page con animaciones atractivas que captan la atención y guían al visitante hacia la conversión desde el primer scroll."
       },
       "project_5": {
-        "title": "CryptoTracker",
-        "description": "Permite ver información sobre criptomonedas, su precio actual etc."
-      },
-      "project_6": {
-        "title": "Sitio de Películas",
-        "description": "Permite ver información sobre películas o series, también se puede buscar o marcar películas o series como favoritas."
-      },
-      "project_7": {
-        "title": "Piedra, papel y tijeras",
-        "description": "Videojuego en tiempo real de piedra, papel y tijeras utilizando web sockets."
-      },
-      "project_8": {
-        "title": "Generador de Perfil Readme en Github",
-        "description": "Un generador visual para crear un archivo README.md increíble para tu perfil de GitHub."
-      },
-      "project_9": {
-        "title": "DevMatch - Desafío de Memoria",
-        "description": "Un juego de memoria con temática de desarrollador. ¡Empareja pares de cartas de tecnologías, forma combos y compite en la tabla de clasificación global!"
-      },
-      "project_10": {
-        "title": "Remover Fondo",
-        "description": "Permite adjuntar una imagen y obtener una copia de la imagen pero quitándole el fondo."
+        "title": "Menú digital",
+        "description": "Menú digital interactivo para restaurantes y cafeterías. Actualiza platos, precios y categorías sin reimprimir nada."
       }
     }
-  },
-  "technologies": {
-    "title": "Tecnologías",
-    "frontend": "Frontend",
-    "backend": "Backend",
-    "others": "Otras"
   },
   "about": {
     "title": "Quiénes somos",
@@ -95,14 +69,10 @@
     },
     "phone": {
       "label": "Llamada",
-      "value": "+53 5XXX XXXX",
-      "href": "tel:+5355XXXXXXX"
+      "value": "+53 59120806",
+      "href": "tel:+5359120806"
     },
     "note": "Atendemos de lunes a sábado (8:00 AM - 5:00 PM)."
-  },
-  "cv": {
-    "download": "Descargar CV",
-    "ariaLabel": "Descargar CV en español en formato PDF"
   },
   "hero": {
     "badge": "Sitios web para negocios cubanos",
@@ -161,7 +131,7 @@
     "whatsappLabel": "Escribir por WhatsApp",
     "whatsappHref": "https://wa.me/5359120806",
     "phoneLabel": "Llamar ahora",
-    "phoneHref": "tel:+5355XXXXXXX",
+    "phoneHref": "tel:+5359120806",
     "socialLine": "También nos encuentras en Instagram y Facebook"
   },
   "footer": {

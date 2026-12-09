@@ -8,56 +8,30 @@
     "contact-details": "Contact details"
   },
   "projects": {
-    "title": "Projects",
-    "viewCode": "View code",
+    "title": "Web sites",
+    "viewCode": "View web site",
     "items": {
       "project_1": {
-        "title": "Inventory Management System",
-        "description": "Complete application for stock control in small businesses. Dashboard with KPIs, product and category CRUD, entry/exit movements, low stock alerts, QR code generation with scanner, and reports with charts and CSV export."
+        "title": "Digital Product Catalog",
+        "description": "Digital product catalog with direct ordering via WhatsApp. Customers browse, pick, and order in seconds — no friction."
       },
       "project_2": {
         "title": "Chilao Terraza - Website for a Bar & Restaurant",
         "description": "Real production website for a bar & restaurant. Displays products with categories, prices, and descriptions. Includes a separate admin panel to manage prices, products, and categories. Paid project actively used by the business."
       },
       "project_3": {
-        "title": "Casa Particular",
-        "description": "REST API for managing tourist accommodations (casa particular type) in Cuba. This backend is built with Django and Django REST Framework, and includes JWT authentication, roles, permissions, advanced filters, and interactive documentation."
+        "title": "Professional Landing Page",
+        "description": "Professional, fast, results-focused landing page that showcases your business and turns visits into customers."
       },
       "project_4": {
-        "title": "Kanban Project",
-        "description": "Lets you manage tasks and also change their status as needed."
+        "title": "Animated Landing Page",
+        "description": "Animated landing page that grabs attention and guides visitors toward conversion from the very first scroll."
       },
       "project_5": {
-        "title": "CryptoTracker",
-        "description": "Lets you view information about cryptocurrencies, their current price, etc."
-      },
-      "project_6": {
-        "title": "Movie Site",
-        "description": "Lets you view information about movies or series; you can also search for or mark movies or series as favorites."
-      },
-      "project_7": {
-        "title": "Rock, Paper, Scissors",
-        "description": "Real-time rock, paper, scissors video game using web sockets."
-      },
-      "project_8": {
-        "title": "GitHub Readme Profile Generator",
-        "description": "A visual generator to create an awesome README.md file for your GitHub profile."
-      },
-      "project_9": {
-        "title": "DevMatch - Memory Challenge",
-        "description": "A developer-themed memory game. Match pairs of technology cards, form combos, and compete on the global leaderboard!"
-      },
-      "project_10": {
-        "title": "Remove Background",
-        "description": "Lets you upload an image and get a copy of the image with the background removed."
+        "title": "Digital Menu",
+        "description": "Interactive digital menu for restaurants and cafés. Update dishes, prices, and categories without reprinting anything."
       }
     }
-  },
-  "technologies": {
-    "title": "Technologies",
-    "frontend": "Frontend",
-    "backend": "Backend",
-    "others": "Others"
   },
   "about": {
     "title": "About us",
@@ -95,14 +69,10 @@
     },
     "phone": {
       "label": "Call",
-      "value": "+53 5XXX XXXX",
-      "href": "tel:+5355XXXXXXX"
+      "value": "+53 59120806",
+      "href": "tel:+5359120806"
     },
     "note": "We attend Monday to Saturday (8:00 AM - 5:00 PM)."
-  },
-  "cv": {
-    "download": "Download CV",
-    "ariaLabel": "Download CV in Spanish in PDF format"
   },
   "hero": {
     "badge": "Websites for Cuban businesses",
@@ -161,7 +131,7 @@
     "whatsappLabel": "Write on WhatsApp",
     "whatsappHref": "https://wa.me/5359120806",
     "phoneLabel": "Call now",
-    "phoneHref": "tel:+5355XXXXXXX",
+    "phoneHref": "tel:+5359120806",
     "socialLine": "You can also find us on Instagram and Facebook"
   },
   "footer": {
