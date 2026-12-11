@@ -14,26 +14,26 @@ export const projects: Project[] = [
   {
     id: '1',
     image: catalogImg,
-    link: 'https://github.com/nelsonacb/frontend_inventory',
+    link: 'https://catalog.auge-digital.com/',
   },
   {
     id: '2',
     image: chilaoImg,
-    link: 'https://github.com/nelsonacb/menu-digital-frontend',
+    link: 'https://chilao-menu.auge-digital.com/',
   },
   {
     id: '3',
     image: landingAnimatedImg,
-    link: 'https://github.com/nelsonacb/private_home_backend',
+    link: 'https://landing-animated.auge-digital.com/',
   },
   {
     id: '4',
     image: landingImg,
-    link: 'https://github.com/nelsonacb/kanban-project-frontend',
+    link: 'https://landing.auge-digital.com/',
   },
   {
     id: '5',
     image: menuImg,
-    link: 'https://github.com/nelsonacb/crypto-dashboard',
+    link: 'https://menu.auge-digital.com/',
   },
 ];
