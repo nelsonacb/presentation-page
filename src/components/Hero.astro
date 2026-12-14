@@ -32,6 +32,10 @@ const { t } = useTranslations(locale);
       <a
         href={t.hero.ctaPrimaryHref}
         class="inline-flex items-center justify-center rounded-lg bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 text-base transition-colors"
+        aria-label="Contactar por WhatsApp con Auge Digital"
+        title={t.hero.ctaPrimary}
+        target="_blank"
+        rel="noopener noreferrer"
       >
         {t.hero.ctaPrimary}
       </a>

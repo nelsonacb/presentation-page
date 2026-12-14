@@ -16,12 +16,20 @@ const { t } = useTranslations(locale);
       <a
         href={t.finalCta.whatsappHref}
         class="inline-flex items-center justify-center gap-2 rounded-lg bg-white text-primary-dark hover:bg-white/90 font-semibold px-6 py-3 transition-colors"
+        aria-label="Contactar por WhatsApp con Auge Digital"
+        title={t.finalCta.whatsappLabel}
+        target="_blank"
+        rel="noopener noreferrer"
       >
         {t.finalCta.whatsappLabel}
       </a>
       <a
         href={t.finalCta.phoneHref}
         class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/40 hover:bg-white/10 text-white font-semibold px-6 py-3 transition-colors"
+        aria-label="Contactar con Auge Digital"
+        title={t.finalCta.phoneLabel}
+        target="_blank"
+        rel="noopener noreferrer"
       >
         {t.finalCta.phoneLabel}
       </a>
