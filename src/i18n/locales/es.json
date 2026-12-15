@@ -20,12 +20,12 @@
         "description": "Sitio web real en producción para un bar restaurante. Muestra productos con categorías, precios y descripciones. Incluye un panel administrativo separado para gestionar precios, productos y categorías. Proyecto pagado y en uso activo por el negocio."
       },
       "project_3": {
-        "title": "Landing page para tu negocio",
-        "description": "Landing page profesional, rápida y enfocada en resultados: presenta tu negocio y convierte visitas en clientes."
-      },
-      "project_4": {
         "title": "Landing page animada para tu negocio",
         "description": "Landing page con animaciones atractivas que captan la atención y guían al visitante hacia la conversión desde el primer scroll."
+      },
+      "project_4": {
+        "title": "Landing page para tu negocio",
+        "description": "Landing page profesional, rápida y enfocada en resultados: presenta tu negocio y convierte visitas en clientes."
       },
       "project_5": {
         "title": "Menú digital",
@@ -59,13 +59,13 @@
     },
     "instagram": {
       "label": "Instagram",
-      "value": "@tu_negocio",
-      "href": "https://instagram.com/tu_negocio"
+      "value": "@augedigital_webs",
+      "href": "https://instagram.com/augedigital_webs"
     },
     "facebook": {
       "label": "Facebook",
-      "value": "Tu Negocio",
-      "href": "https://facebook.com/tu_negocio"
+      "value": "Auge Digital",
+      "href": "https://facebook.com/share/19X4RcvhBU"
     },
     "phone": {
       "label": "Llamada",

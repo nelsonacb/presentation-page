@@ -20,12 +20,12 @@
         "description": "Real production website for a bar & restaurant. Displays products with categories, prices, and descriptions. Includes a separate admin panel to manage prices, products, and categories. Paid project actively used by the business."
       },
       "project_3": {
-        "title": "Professional Landing Page",
-        "description": "Professional, fast, results-focused landing page that showcases your business and turns visits into customers."
-      },
-      "project_4": {
         "title": "Animated Landing Page",
         "description": "Animated landing page that grabs attention and guides visitors toward conversion from the very first scroll."
+      },
+      "project_4": {
+        "title": "Professional Landing Page",
+        "description": "Professional, fast, results-focused landing page that showcases your business and turns visits into customers."
       },
       "project_5": {
         "title": "Digital Menu",
@@ -59,13 +59,13 @@
     },
     "instagram": {
       "label": "Instagram",
-      "value": "@tu_negocio",
-      "href": "https://instagram.com/tu_negocio"
+      "value": "@augedigital_webs",
+      "href": "https://instagram.com/augedigital_webs"
     },
     "facebook": {
       "label": "Facebook",
-      "value": "Tu Negocio",
-      "href": "https://facebook.com/tu_negocio"
+      "value": "Auge Digital",
+      "href": "https://facebook.com/share/19X4RcvhBU"
     },
     "phone": {
       "label": "Call",
